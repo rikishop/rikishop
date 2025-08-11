@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Produk Terbaru</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #fff;
+    }
+    header {
+      background: #0b66ff;
+      color: white;
+      padding: 15px;
+      font-size: 20px;
+      font-weight: bold;
+    }
+    .search-box {
+      background: white;
+      border-radius: 20px;
+      padding: 5px 10px;
+      margin-top: 8px;
+    }
+    .search-box input {
+      border: none;
+      outline: none;
+      width: 100%;
+      font-size: 14px;
+    }
+    h2 {
+      margin: 15px;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 12px;
+      padding: 0 15px 30px;
+    }
+    .card {
+      border-radius: 10px;
+      overflow: hidden;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+      background: white;
+      display: flex;
+      flex-direction: column;
+    }
+    .card img {
+      width: 100%;
+      height: 130px;
+      object-fit: cover;
+    }
+    .card-body {
+      padding: 10px;
+      flex: 1;
+    }
+    .badge {
+      background: #0b66ff;
+      color: white;
+      font-size: 12px;
+      padding: 3px 8px;
+      border-radius: 5px;
+      display: inline-block;
+      margin-bottom: 5px;
+    }
+    .title {
+      font-weight: bold;
+      margin-bottom: 5px;
+    }
+    .price {
+      color: green;
+      font-weight: bold;
+      margin-bottom: 10px;
+    }
+    .btn {
+      background: orange;
+      color: white;
+      text-align: center;
+      padding: 10px;
+      text-decoration: none;
+      font-weight: bold;
+      display: block;
+      border-radius: 0 0 10px 10px;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    HIRO
+    <div class="search-box">
+      <input type="text" placeholder="Pencarian..">
+    </div>
+  </header>
+
+  <h2>Produk Terbaru</h2>
+
+  <div class="grid">
+    <!-- Card 1 -->
+    <div class="card">
+      <img src="gambar1.jpg" alt="Sprintpedia">
+      <div class="card-body">
+        <div class="badge">rikishop</div>
+        <div class="title">Sprintpedia</div>
+        <div class="price">Rp5.000</div>
+      </div>
+      <a class="btn" href="https://wa.me/6285892366045" target="_blank">BUAT WEB</a>
+    </div>
+
+    <!-- Card 2 -->
+    <div class="card">
+      <img src="gambar2.jpg" alt="alight motion">
+      <div class="card-body">
+        <div class="badge">rikishop</div>
+        <div class="title">alight motion prem 1 bulan private</div>
+        <div class="price">Rp7.000</div>
+      </div>
+      <a class="btn" href="https://wa.me/6285892366045" target="_blank">BUAT WEB</a>
+    </div>
+
+    <!-- Card 3 -->
+    <div class="card">
+      <img src="gambar3.jpg" alt="Canva">
+      <div class="card-body">
+        <div class="badge">rikishop</div>
+        <div class="title">Canva pro 1 bulan </div>
+        <div class="price">Rp5.000</div>
+      </div>
+      <a class="btn" href="https://wa.me/6285892366045" target="_blank">BUAT WEB</a>
+    </div>
+
+    <!-- Card 4 -->
+    <div class="card">
+      <img src="gambar4.jpg" alt="Minecraft">
+      <div class="card-body">
+        <div class="badge">rikishop</div>
+        <div class="title">Minecraft ori</div>
+        <div class="price">Rp20.000</div>
+      </div>
+      <a class="btn" href="https://wa.me/6285892366045" target="_blank">BUAT WEB</a>
+    </div>
+  </div>
+
+</body>
+</html>
